@@ -6,4 +6,5 @@ public class Bool {
         boolean isEligibleToVote = age >= minAge;
         System.out.println("Is the person eligible to vote? " + isEligibleToVote);
     }
+    
 }
